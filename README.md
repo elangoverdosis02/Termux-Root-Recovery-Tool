@@ -58,7 +58,7 @@ yes | pkg install android-tools
 # Installation Termux-Root-Recovery-Tool in Termux :-
 
 ```console
-git clone https://github.com/Ishu43642/Termux-Root-Recovery-Tool.git
+git clone https://github.com/elangoverdosis02/Termux-Root-Recovery-Tool.git
 ```
 
 ```console
